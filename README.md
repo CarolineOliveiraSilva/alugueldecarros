@@ -1,8 +1,8 @@
-# 🚗 Sistema de Aluguel de Carros - Banco de Dados SQL
+#  Sistema de Aluguel de Carros - Banco de Dados SQL
 
 Este repositório contém o script SQL para a criação e população inicial do banco de dados `sistemaaluguelcarros`, desenvolvido como parte de um projeto de estudo e aprimoramento em SQL e MySQL.
 
-## 🎯 Objetivo do Projeto
+##  Objetivo do Projeto
 
 O objetivo principal deste projeto é simular um sistema básico de gestão para uma locadora de veículos, permitindo praticar e demonstrar habilidades em:
 - **Design de Banco de Dados:** Modelagem de tabelas para clientes, inventário de veículos e marcas.
