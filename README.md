@@ -73,5 +73,5 @@ Aqui estão alguns exemplos de consultas que podem ser executadas neste banco de
 Sinta-se à vontade para explorar, sugerir melhorias ou adicionar novas funcionalidades.
 
 ---
-**Desenvolvido por:** [Seu Nome - Caroline Oliveira Silva]
-**LinkedIn:** [Link para o seu perfil do LinkedIn]
+**Desenvolvido por:**  Caroline Oliveira 
+
